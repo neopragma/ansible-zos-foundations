@@ -13,3 +13,19 @@
 ## Development Workflow 
 
 - [Workflow 1: One cycle through the workflow](lab/workflow_1.md)
+
+## Linux 
+
+- [Linux 1: Work with files and directories](lab/linux_1.md)
+- [Linux 2: Write a simple shell script](lab/linux_2.md)
+
+## JSON
+
+- [JSON 1: Process JSON in Ansible](lab/json_1.md)
+
+## z/OS
+
+- [z/OS 1: List data sets](lab/zos_1.md)
+- [z/OS 2: Allocate sequential data set using TSO command](lab/zos_2.md)
+- [z/OS 3: Allocate a source library using ISPF and zos_data_set](lab/zos_3.md)
+

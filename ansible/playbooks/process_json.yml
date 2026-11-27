@@ -1,0 +1,14 @@
+- name: Extract values from a JSON document
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  vars:
+    document:
+# You complete this as part of Lab: JSON 1: Processing JSON in Ansible
+
+  tasks:
+    - name: Show individual elements
+      ansible.builtin.debug:
+        msg:
+# You complete this as part of Lab: JSON 1: Processing JSON in Ansible

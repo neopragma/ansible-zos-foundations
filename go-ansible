@@ -1,0 +1,1 @@
+ssh -i dynamic_key.pem ansible@54.177.73.146
