@@ -1,0 +1,20 @@
+---
+- name: Submit job using TSO
+  hosts: zoslab
+  gather_facts: false
+  environment: "{{ environment_vars }}" 
+
+  tasks:
+    - name: Execute TSO command
+      ibm.ibm_zos_core.zos_tso_command:
+        commands:
+          - "SUBMIT 'IBMUSER.LAB.JCL(RACFCMDS)'"
+      register: tso_result
+
+    - name: Assert the command returned RC 0
+      ansible.builtin.assert:
+        that:
+          - tso_result.output[0].rc == 0
+        fail_msg: "Job failed with RC {{ tso_result.output[0].rc }}"
+        success_msg: "Job completed with RC 0"
+
