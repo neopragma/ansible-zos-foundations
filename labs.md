@@ -28,4 +28,5 @@
 - [z/OS 1: List data sets](lab/zos_1.md)
 - [z/OS 2: Allocate sequential data set using TSO command](lab/zos_2.md)
 - [z/OS 3: Allocate a source library using ISPF and zos_data_set](lab/zos_3.md)
+- [z/OS 4: Submit a job using zos_submit](lab/zos_4.md)
 
