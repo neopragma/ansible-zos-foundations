@@ -44,7 +44,7 @@ Display the JSON output returned from the z/OS host.
 
 Repeat the development cycle until you are satisfied with the result.
 
-### Step 9. Copy the JCL member to your Ansible project
+### Step 9. Submit the same job with JCL residing on the Control Node
 
 Create a subdirectory under your ```playbooks``` directory named ```jcl```.
 
