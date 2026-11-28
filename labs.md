@@ -7,26 +7,27 @@
 - [Getting Started 3: Install (or verify) a 3270 Terminal Emulator](labs/getting_started_3.md)
 - [Getting Started 4: Verify you can access TSO and ISPF](labs/getting_started_4.md)
 - [Getting Started 5: Verify access to USS via omvs or iShell](labs/getting_started_5.md)
-- [Getting Started 6: Access your Ansible control node via ssh](lab/getting_started_6.md)
-- [Getting Started 7: Access the Ansible Automation Platform (AAP)](lab/getting_started_7.md)
+- [Getting Started 6: Access your Ansible control node via ssh](labs/getting_started_6.md)
+- [Getting Started 7: Access the Ansible Automation Platform (AAP)](labs/getting_started_7.md)
 
 ## Development Workflow 
 
-- [Workflow 1: One cycle through the workflow](lab/workflow_1.md)
+- [Workflow 1: One cycle through the workflow](labs/workflow_1.md)
 
 ## Linux 
 
-- [Linux 1: Work with files and directories](lab/linux_1.md)
-- [Linux 2: Write a simple shell script](lab/linux_2.md)
+- [Linux 1: Work with files and directories](labs/linux_1.md)
+- [Linux 2: Write a simple shell script](labs/linux_2.md)
 
 ## JSON
 
-- [JSON 1: Process JSON in Ansible](lab/json_1.md)
+- [JSON 1: Process JSON in Ansible](labs/json_1.md)
 
 ## z/OS
 
-- [z/OS 1: List data sets](lab/zos_1.md)
-- [z/OS 2: Allocate sequential data set using TSO command](lab/zos_2.md)
-- [z/OS 3: Allocate a source library using ISPF and zos_data_set](lab/zos_3.md)
-- [z/OS 4: Submit a job using zos_submit](lab/zos_4.md)
+- [z/OS 1: List data sets](labs/zos_1.md)
+- [z/OS 2: Allocate sequential data set using TSO command](labs/zos_2.md)
+- [z/OS 3: Allocate a source library using ISPF and zos_data_set](labs/zos_3.md)
+- [z/OS 4: Submit a job using zos_submit](labs/zos_4.md)
+- [z/OS 5: Allocate a source library using JCL and zos_submit](labs/zos_5.md)
 
