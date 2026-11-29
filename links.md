@@ -29,6 +29,10 @@
 - [INI cheatsheet at quickref.me](https://quickref.me/ini.html)
 - [INI File Format Explained](https://devtoolshub.net/blog/ini-file-format-explained)
 
+## Jinja
+
+- [Jinja home page](https://jinja.palletsprojects.com/en/latest/templates/)
+
 ## JSON 
 
 - [JSON cheatsheet at quickref.me](https://quickref.me/json.html)

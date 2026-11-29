@@ -30,4 +30,8 @@
 - [z/OS 3: Allocate a source library using ISPF and zos_data_set](labs/zos_3.md)
 - [z/OS 4: Submit a job using zos_submit](labs/zos_4.md)
 - [z/OS 5: Allocate a source library using JCL and zos_submit](labs/zos_5.md)
+- [z/OS 6: Allocate multiple source libraries using JCL and zos_submit](labs/zos_6.md)
 
+## Ansible command line 
+
+- [Ansible 1: ansible-inventory command](labs/ansible_1.md)
