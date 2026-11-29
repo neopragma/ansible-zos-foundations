@@ -38,5 +38,8 @@
 
 ## Ansible Automation Platform 
 
-- [AAP 1: Import your Ansible project](labs/aap_1.md)
-- [AAP 2: Create a template and run zos_ping](labs/aap_2.md)
+- [AAP 1: Import your Ansible project](labs/aap_1.md) 
+- [AAP 2: Create dynamic inventory for your project](labs/aap_2.md)
+- [AAP 3: Create an Inventory Source and sync it](labs/aap_3.md)
+- [AAP 4: Load the GPG Public Key for the class z/OS host](labs/aap_4.md)
+- [AAP x: Create a template and run zos_ping](labs/aap_2.md)

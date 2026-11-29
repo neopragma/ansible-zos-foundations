@@ -43,4 +43,4 @@ After you've tried to work through any issues on your own for a few minutes, the
 
 ### Step 3. Verify the results 
 
-You should end up with an inventory and a project. The environment variables defined in your standalone Ansible project should appear under the inventory's host or group variables. The AAP picks up this information automatically provided the standalone project has the standard directory structure and contents. Otherwise, you might have to copy these values to the AAP manually.
+You should end up with a project that shows up in the list of projects under Automation Execution => Projects. 
