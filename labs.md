@@ -35,3 +35,8 @@
 ## Ansible command line 
 
 - [Ansible 1: ansible-inventory command](labs/ansible_1.md)
+
+## Ansible Automation Platform 
+
+- [AAP 1: Import your Ansible project](labs/aap_1.md)
+- [AAP 2: Create a template and run zos_ping](labs/aap_2.md)
