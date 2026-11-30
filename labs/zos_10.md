@@ -1,20 +1,20 @@
 [Back to Labs](../labs.md)
 
-# Lab: z/OS 10: Use module zos_raw to create a VSAM KSDS
+# Lab: z/OS 11: Use module zos_gather_facts to query information about a z/OS host
 
 ## Goal 
 
-Learn how to define a VSAM KSDS using features provided in the zos_raw module. 
+Learn how to use the ```zos_gather_facts``` module to query information about z/OS hosts. Create a playbook that will serve as a reference for you in future.
 
 ## Steps
 
 ### Step 1. Find relevant documentation
 
-Look for documentation about the zos_raw. You can also use an AI assistant to help with this lab. 
+Look for documentation about module ```zos_gather_facts```. You can also use an AI assistant to help with this lab. 
 
 ### Step 2. Create an Ansible playbook
 
-Write an Ansible playbook that carries out the same steps as the JCL you prepared in lab z/OS 9, but using features of module ```zos_raw``` from collection ```ibm.ibm_zos_core```.
+Explore the features and behavior of the ```zos_gather_facts``` module by trying different options and seeing what happens.
 
 ### Step 3. Sync your project with the Ansible Automation Platform (AAP)
 

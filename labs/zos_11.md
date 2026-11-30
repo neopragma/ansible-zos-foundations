@@ -1,6 +1,6 @@
 [Back to Labs](../labs.md)
 
-# Lab: z/OS 10: Use module zos_raw to create a VSAM KSDS
+# Lab: z/OS 11: Use module zos_gather_facts
 
 ## Goal 
 
