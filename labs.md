@@ -31,6 +31,8 @@
 - [z/OS 4: Submit a job using zos_submit](labs/zos_4.md)
 - [z/OS 5: Allocate a source library using JCL and zos_submit](labs/zos_5.md)
 - [z/OS 6: Allocate multiple source libraries using JCL and zos_submit](labs/zos_6.md)
+- [z/OS 7: Extract an Ansible Role to submit one job](labs/zos_7.md)
+- [z/OS 8: Use zos_data_set to achieve the same result as z/OS Lab 7](labs/zos_8.md)
 
 ## Ansible command line 
 
@@ -41,5 +43,4 @@
 - [AAP 1: Import your Ansible project](labs/aap_1.md) 
 - [AAP 2: Create dynamic inventory for your project](labs/aap_2.md)
 - [AAP 3: Create an Inventory Source and sync it](labs/aap_3.md)
-- [AAP 4: Load the GPG Public Key for the class z/OS host](labs/aap_4.md)
-- [AAP x: Create a template and run zos_ping](labs/aap_2.md)
+- [AAP 4: Create templates and run playbooks](labs/aap_4.md)
