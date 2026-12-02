@@ -1,19 +1,25 @@
 [Back to Labs](../labs.md)
 
-# Lab: Getting Started 3: Install (or verify) a 3270 terminal emulator
+# Lab: Getting Started 3: Install (or verify) development tools
 
-## Goal 
+### Goal 
 
-Ensure you have a 3270 terminal emulator installed on the system from which you will access z/OS directly.
+Ensure you have the development tools necessary for class labs.
 
-## Steps
+### Steps 
 
-### Step 1. Install or verify a terminal emulator is installed
+You will use either a VM provided by ProTech or your personal system as your development environment. 
 
-#### Step 1.1. If using a ProTech VM
+If you are using a VM, follow these steps:
 
-The ProTech VMs have three 3270 terminal emulators installed. Choose one you would like to use for the class and verify that you can start it and stop it normally.
+- [Getting Started 3a: Verify tools on the VM](getting_started_3a.md)
 
-#### Step 1.2. If using your own system 
+If you are using your own system, follow these steps:
 
-If you don't already have a 3270 terminal emulator installed, choose one of the products listed in file [/links.md](../links.md) or any equivalent product you prefer and install it. Verify you can start it and stop it normally.
+- [Getting Started 3b: Install (or verify) a git client](getting_started_3b.md)
+- [Getting Started 3c: Install (or verify) VSCode](getting_started_3c.md)
+- [Getting Started 3d: Install (or verify) a 3270 terminal emulator](getting_started_3d.md)
+
+
+
+

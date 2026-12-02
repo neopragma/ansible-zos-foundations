@@ -1,23 +1,13 @@
 [Back to Labs](../labs.md)
 
-# Lab: Getting Started 2: Install (or verify) VSCode
+# Lab: Getting Started 2: Fork the GitHub repository
 
-## Goal 
+### Goal 
 
-Ensure you have a working installation of Microsoft VSCode (or the IDE/text editor of your choice).
+Obtain your personal copy of the class GitHub repository
 
-## Steps
+### Steps
 
-### Step 1. Install or verify VSCode is installed
+1. Fork the class starter repo under your GitHub userid.
 
-#### Step 1.1. If using a ProTech VM
-
-The ProTech VMs have VSCode pre-installed. Locate its icon and start it. Navigate to the directory where you cloned your GitHub repo and open that directory.
-
-#### Step 1.2. If using VSCode on your own system 
-
-If you don't already have VSCode installed, follow the link provided in file [/links.md](../links.md) to install it. Start VSCode in the directory where you cloned your GitHub repo. 
-
-#### Step 1.3. If using another IDE/editor on your own system
-
-Start your IDE/editor in the directory where you cloned your GitHub repo. 
+In a Web browser, navigate to https://github.com/neopragma/ansible-zos-foundations. From the options near the top of the window, choose "Fork." Follow the prompts to complete the process. 

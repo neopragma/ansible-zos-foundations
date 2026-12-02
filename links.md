@@ -7,6 +7,7 @@
     - [Managing z/OS Hosts with Ansible](https://docs.ansible.com/projects/ansible/latest/os_guide/intro_zos.html)
 - [Ansible for IBM z Documentation](https://ibm.github.io/z_ansible_collections_doc/)
     - [Version Compatibility Matrix](https://ibm.github.io/z_ansible_collections_doc/ibm_zos_core/docs/source/collection-requirements.html)
+    - [Version Compatibility Matrix](https://ibm.github.io/z_ansible_collections_doc/ibm_zos_core/docs/source/resources/releases_maintenance.html)
 - [Ansible developer guide for writing custom modules](https://docs.ansible.com/projects/ansible/latest/dev_guide/index.html)   
 - [Writing an Ansible filter plugin](https://docs.ansible.com/projects/ansible/latest/plugins/filter.html) 
 
@@ -87,6 +88,7 @@
 ## Git and GitHub
 
 - [Git home page - documentation and tutorials](https://git-scm.dev/doc)
+- [Useful walkthrough of a git workflow at infinum.com](https://infinum.com/handbook/qa/tools/version-control-systems/using-git-basics)
 - [Git cheatsheet (official)](https://git-scm.com/cheat-sheet)
 - [GitHub documentation (official)](https://docs.github.com/en)
     - [How to fork a repository](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo)
