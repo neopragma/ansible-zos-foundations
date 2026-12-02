@@ -1,6 +1,6 @@
 # Ansible and AAP for z/OS Foundations
 
-This repo is meant as a starter for training classes on using Ansible and the Ansible Automation Platform (AAP) to manage z/OS systems. Students should fork the project so that they have their own copy of it to work in and to save for future reference. 
+This repo supports training classes on using Ansible and the Ansible Automation Platform (AAP) to manage z/OS systems. Students should fork the project so that they have their own copy of it to work in and to save for future reference. 
 
 ## Labs 
 
@@ -16,7 +16,7 @@ The [labs.md](labs.md) file contains links to instructions for each lab. The ind
 
 The [links.md](links.md) file contains links to Internet resources such as documentation and cheatsheets. 
 
-Subdirectory ```documents``` contains files provided by the training company. They guide you through certain administrative tasks and provide details such as login credentials for various systems you will use during class.
+Subdirectory ```documents``` contains files provided by the training company. They guide you through certain administrative tasks and provide details such as login credentials for various systems you will use during class. 
 
 Subdirectory ```ansible``` contains a standalone Ansible project layout with some sample files included. It is the "starter" for the lab work, and the Ansible project you will import into the AAP. 
 
