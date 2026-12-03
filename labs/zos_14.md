@@ -12,7 +12,7 @@ Learn how to execute selected tasks based on the current version of ibm_zos_core
 
 Find the Ansible documentation about the ansible builtin module, ```command```.
 
-### Step 2. Enhance a previous playbook
+### Step 2. Develop a new playbook
 
 Develop a playbook that tests the version of collection ```ibm.ibm_zos_core``` at runtime and executes a trivial task when the version is below a given level and a different task when the version is at or above another level.
 
