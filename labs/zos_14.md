@@ -16,6 +16,8 @@ Find the Ansible documentation about the ansible builtin module, ```command```.
 
 Develop a playbook that tests the version of collection ```ibm.ibm_zos_core``` at runtime and executes a trivial task when the version is below a given level and a different task when the version is at or above another level.
 
+For example, to use features of module ```zos_user``` to manage RACF user profiles, you must be running at least version 2.0.0 of ```ibm.ibm_zos_core```. If your version is below 2.0.0, you must use module ```tso_command``` to perform the equivalent actions.
+
 The [Version Compatibility Matrix](https://ibm.github.io/z_ansible_collections_doc/ibm_zos_core/docs/source/resources/releases_maintenance.html) might be useful for deciding which version levels you want to look for in your playbook. For purposes of this lab, the exact version level isn't important. 
 
 ### Step 3. Sync your project with the Ansible Automation Platform (AAP)
