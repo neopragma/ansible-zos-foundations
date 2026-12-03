@@ -45,8 +45,10 @@
 - [z/OS 9: Use template JCL to create a VSAM KSDS](labs/zos_9.md)
 - [z/OS 10: Use module zos_raw to create a VSAM KSDS](labs/zos10.md)
 - [z/OS 11: Use module zos_gather_facts to collect information about a z/OS host](labs/zos11.md)
+- [z/OS 12: Use retry, until, and delay](labs/zos12.md)
+- [z/OS 13: Use block, rescue, and always](labs/zos13.md)
 
-## Ansible command line 
+## Ansible command-line
 
 - [Ansible 1: ansible-inventory command](labs/ansible_1.md)
 
