@@ -43,11 +43,11 @@
 - [z/OS 7: Extract an Ansible Role to submit one job](labs/zos_7.md)
 - [z/OS 8: Use zos_data_set to achieve the same result as z/OS Lab 7](labs/zos_8.md)
 - [z/OS 9: Use template JCL to create a VSAM KSDS](labs/zos_9.md)
-- [z/OS 10: Use module zos_raw to create a VSAM KSDS](labs/zos10.md)
-- [z/OS 11: Use module zos_gather_facts to collect information about a z/OS host](labs/zos11.md)
-- [z/OS 12: Use retry, until, and delay](labs/zos12.md)
-- [z/OS 13: Use block, rescue, and always](labs/zos13.md)
-- [z/OS 14: Check the version of ibm_zos_core at runtime](labs/zos14.md)
+- [z/OS 10: Use module zos_raw to create a VSAM KSDS](labs/zos_10.md)
+- [z/OS 11: Use module zos_gather_facts to collect information about a z/OS host](labs/zos_11.md)
+- [z/OS 12: Use retry, until, and delay](labs/zos_12.md)
+- [z/OS 13: Use block, rescue, and always](labs/zos_13.md)
+- [z/OS 14: Check the version of ibm_zos_core at runtime](labs/zos_14.md)
 
 ## Ansible command-line
 
